@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hihi everyone 👋
 
 <!--
 **ting0608/ting0608** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+This is Ting Chung Cheng aka CC. I explore a lots of stuff.
+
+Heres my [portfolio](https://ting0608.github.io/) page. Go fist me a bump!

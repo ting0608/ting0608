@@ -15,6 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-This is Ting Chung Cheng aka CC. I explore a lots of stuff.
+This is Ting Chung Cheng aka CC. Currently a mobile app dev for a MNC.
 
 Heres my [portfolio](https://ting0608.github.io/) page. Go fist me a bump!

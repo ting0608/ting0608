@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 
 This is Ting Chung Cheng aka CC. I do apps and some cloud.
 
-Heres my [portfolio](https://tingchungcheng.github.io/) page. Go fist me a bump!
+Heres my [portfolio](https://tingchungcheng.github.io/) page.
